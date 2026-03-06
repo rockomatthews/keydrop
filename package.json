@@ -1,0 +1,26 @@
+{
+  "name": "keydrop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "keygen": "node scripts/keygen.mjs",
+    "consume": "node scripts/consume.mjs"
+  },
+  "dependencies": {
+    "@upstash/redis": "^1.35.3",
+    "next": "16.1.6",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "typescript": "^5"
+  }
+}
